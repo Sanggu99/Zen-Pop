@@ -1,0 +1,8 @@
+{
+  "name": "Zen-Pop: Healing Bubble Fidget",
+  "description": "A relaxing ASMR bubble-popping experience with subconscious Korean learning, powered by Hand Tracking and Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
